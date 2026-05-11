@@ -1,0 +1,2 @@
+[console_scripts]
+dm = dm_runtime.app.cli:main
